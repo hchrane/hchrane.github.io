@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><body>
+<script>
+  if (window.opener) {
+    window.opener.postMessage(
+      { type: "ms_auth_callback", search: window.location.search },
+      "*"
+    );
+  }
+  window.close();
+</script>
+</body></html>
